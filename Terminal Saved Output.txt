@@ -1,0 +1,47 @@
+Last login: Sat Jan 10 00:58:19 on ttys000
+jeetsorathiya@192 ~ % import pandas
+zsh: command not found: import
+jeetsorathiya@192 ~ % python3
+
+Python 3.14.2 (v3.14.2:df793163d58, Dec  5 2025, 12:18:06) [Clang 16.0.0 (clang-1600.0.26.6)] on darwin
+Type "help", "copyright", "credits" or "license" for more information.
+>>> import pandas
+>>> import networkx
+>>> import matplotlib
+>>> import sklearn
+>>> exit()
+... 
+jeetsorathiya@192 ~ % nano data.csv
+
+
+
+
+
+
+
+
+
+  UW PICO 5.09                     File: data.csv                     Modified  
+
+source_user,target_user,interaction,label
+u1,u2,retweet,misinfo
+u2,u3,retweet,misinfo
+u3,u4,retweet,misinfo
+u4,u5,retweet,misinfo
+u2,u5,reply,misinfo
+u6,u2,retweet,real
+u7,u3,reply,real
+
+
+
+
+
+
+
+
+
+
+
+
+^G Get Help  ^O WriteOut  ^R Read File ^Y Prev Pg   ^K Cut Text  ^C Cur Pos   
+^X Exit      ^J Justify   ^W Where is  ^V Next Pg   ^U UnCut Text^T To Spell  

@@ -1,0 +1,16 @@
+source_user,target_user,interaction,label
+u1,u2,retweet,misinfo
+u2,u3,retweet,misinfo
+u3,u4,retweet,misinfo
+u4,u5,retweet,misinfo
+u2,u5,reply,misinfo
+u6,u2,retweet,real
+u7,u3,reply,real
+
+
+ 
+
+
+
+
+
